@@ -1,7 +1,7 @@
 name: dart_fundamental
-description: A sample command-line application.
+description: Learning fundamental dart
 version: 1.0.0
-# repository: https://github.com/my_org/my_repo
+repository: https://github.com/angga-domeos/dart_fundamental
 
 environment:
   sdk: ^3.13.2
